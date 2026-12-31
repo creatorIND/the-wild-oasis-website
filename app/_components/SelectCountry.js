@@ -1,7 +1,6 @@
-import { getCountries } from "@/app/_lib/data-service";
+import countries from "@/app/_lib/countries.json";
 
 async function SelectCountry({ defaultCountry, name, id, className }) {
-	const countries = await getCountries();
 	const flag =
 		countries.find((country) => country.name === defaultCountry)?.flag ??
 		"";
