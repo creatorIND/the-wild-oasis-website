@@ -116,9 +116,9 @@ export default function Page() {
 								Oasis, accessible from{" "}
 								<Link
 									className="text-accent-500 underline underline-offset-4 decoration-1 decoration-dashed hover:decoration-solid"
-									href="https://oasis.sujalsinha.dev"
+									href="https://oasis.sujalsinha.com"
 									target="_blank">
-									https://oasis.sujalsinha.dev
+									https://oasis.sujalsinha.com
 								</Link>
 							</li>
 							<li>
